@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --color-primary: #b88e2f;
+  --color-primary-dark: #9f7925;
+  --color-cream: #fff3e3;
+  --color-cream-light: #fcf8f3;
+  --color-surface: #f4f5f7;
+  --color-badge-sale: #e97171;
+  --color-badge-new: #2ec1ac;
+  --color-dark: #3a3a3a;
+  --color-muted: #898989;
+}
+
+@layer base {
+  body {
+    font-family: "Poppins", sans-serif;
+    color: #3a3a3a;
+    background-color: #ffffff;
+  }
+}
